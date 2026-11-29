@@ -70,4 +70,6 @@
 
 > • comprehensive multi part playlist bridging traditional networking with AWS on [AWS Networking Playlist](https://www.youtube.com/watch?v=nKrc3FAIYHU&list=PLzde74P_a04d6M7U-3_r4EJHTBg1UJfzT)
 
+> • free foundational cloud computing courses and digital badges on [AWS Educate](https://www.awseducate.com/)
+
 </sub><br>
