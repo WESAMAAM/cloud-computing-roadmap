@@ -118,17 +118,17 @@ In this phase, you will move into deeper engineering and architecture topics by 
 
 <sub>
 
-> • The official student club community group where members ask questions and share progress [AWS Cloud Computing WhatsApp Group](https://chat.whatsapp.com/FYpwSMmx2D76qt2eAM0vtF?s=sh&p=a&iam=2)
+> • student club community group where members ask questions and share progress [AWS Cloud Computing WhatsApp Group](https://chat.whatsapp.com/FYpwSMmx2D76qt2eAM0vtF?s=sh&p=a&iam=2)
 
-> • The official Amazon Web Services introductory guide explaining core cloud computing concepts on [Amazon Web Services (AWS)](https://aws.amazon.com/what-is-aws/)
+> • Amazon Web Services introductory guide explaining core cloud computing concepts on [Amazon Web Services (AWS)](https://aws.amazon.com/what-is-aws/)
 
-> • The official certification page outlining exam domains, preparation resources, and scheduling details for beginners on [AWS Certified Cloud Practitioner](https://aws.amazon.com/certification/certified-cloud-practitioner/)
+> • certification page outlining exam domains, preparation resources, and scheduling details for beginners on [AWS Certified Cloud Practitioner](https://aws.amazon.com/certification/certified-cloud-practitioner/)
 
-> • The official certification page detailing architectural domains and exam requirements on [AWS Certified Solutions Architect Associate](https://aws.amazon.com/certification/certified-solutions-architect-associate/)
+> • certification page detailing architectural domains and exam requirements on [AWS Certified Solutions Architect Associate](https://aws.amazon.com/certification/certified-solutions-architect-associate/)
 
-> • The official Microsoft documentation page introducing Azure cloud services and core capabilities for comparison on [Microsoft Azure](https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-azure)
+> • Microsoft documentation page introducing Azure cloud services and core capabilities for comparison on [Microsoft Azure](https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-azure)
 
-> • The official Google Cloud overview page highlighting its cloud platform benefits and enterprise tools on [Google Cloud Platform (GCP)](https://cloud.google.com/why-google-cloud)
+> • Google Cloud overview page highlighting its cloud platform benefits and enterprise tools on [Google Cloud Platform (GCP)](https://cloud.google.com/why-google-cloud)
 
 </sub><br>
 
