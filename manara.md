@@ -70,7 +70,7 @@ The following steps guide you through earning a `100% free` exam voucher to book
 
 <a href="" target="_blank">
   <img src="media/Screenshot 2026-11-29 215643.png" width="650" align="right" style="margin-left: 20px;" alt="">
-</a>
+</a><br>
 
 7. Pass all required **Mock Exams** according to their eligibility rules to qualify for the full free **AWS Certified Cloud Practitioner (CLF-C02)** exam voucher
 
