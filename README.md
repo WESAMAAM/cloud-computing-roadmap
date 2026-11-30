@@ -5,7 +5,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="/media/RoadmapLogoWhite.png">
     <source media="(prefers-color-scheme: light)" srcset="/media/RoadmapLogoBlack.png">
-    <img src="media/logo-black.png" width="1000" alt="Main Sponsors">
+    <img src="media/RoadmapLogoBlack.png" width="1000" alt="Cloud Computing Roadmap">
   </picture>
 </div>
 
