@@ -8,7 +8,7 @@
 
 > • community initiatives and workshop sessions by [AWS Student Builder Group at UB](https://www.linkedin.com/company/asbg-ub/home/) presented by [Ali Al-Abdullah](https://ali-hussain.sa/)
 
-> • social enterprise offering free exam vouchers for AWS certifications including AWS Certified Cloud Practitioner CLF C02 on [Manara](https://manara.tech/)
+> • social enterprise offering free exam vouchers for AWS certifications including AWS Certified Cloud Practitioner (CLF-C02) on [Manara](https://manara.tech/)
 
 > • official certification details, exam guide, and scheduling portal on [AWS Certified Cloud Practitioner](https://aws.amazon.com/certification/certified-cloud-practitioner/)
 
