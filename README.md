@@ -13,7 +13,7 @@
 
 ## About 🎯
 
-This is a complete step-by-step cloud computing learning roadmap built for students and beginners using Amazon Web Services (AWS)<br>
+This is a complete step-by-step cloud computing learning roadmap built for students, beginners and all tech roles using Amazon Web Services (AWS)<br>
 where you will learn how to work with the cloud across different tech roles, and you will also dive deeper to master its core areas if your goal is to specialize in cloud engineering
 
 ## Why Cloud? ☁️🤔
