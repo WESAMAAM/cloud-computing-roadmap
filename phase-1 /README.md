@@ -18,6 +18,6 @@ In this phase, you will build your core cloud foundation step by step by answeri
 
 <div align="center">
 
-> Completing Phase 1 takes approximately **``~ 40 to 50 hours / ~ 5 weeks - 10 hours per week``** in total, All learning materials are **``100% free``**, and the only optional cost is **$100 USD** if you decide to take the official AWS Certified Cloud Practitioner exam (without the free voucher)
+> Completing Phase 1 takes approximately **``~ 30 to 40 hours / ~ 4 weeks - 10 hours per week``** in total, All learning materials are **``100% free``**, and the only optional cost is **$100 USD** if you decide to take the official **AWS Certified Cloud Practitioner** exam (without the free voucher)
 
 </div>
