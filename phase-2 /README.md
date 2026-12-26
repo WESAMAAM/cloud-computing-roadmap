@@ -20,6 +20,7 @@ In this phase, you will move into deeper engineering and architecture topics by 
 
 <div align="center">
 
-> Phase 2 is not ready yet and is currently under consideration, To stay updated and get notified, join our [**AWS Cloud Computing WhatsApp Group!**](https://chat.whatsapp.com/FYpwSMmx2D76qt2eAM0vtF?s=sh&p=a&iam=2)
+> Phase 2 is not ready yet and is currently under consideration, To stay updated and get notified<br> join our [**AWS Cloud Computing WhatsApp Group!**](https://chat.whatsapp.com/FYpwSMmx2D76qt2eAM0vtF?s=sh&p=a&iam=2)<br><br> Are you a cloud professional, whether a Cloud Engineer, Architect, or any other cloud specialist? Would you like to help us build Phase 2? We'd be more than happy to have you contribute!
+Join our AWS Cloud Computing WhatsApp Group to get in touch with us, share your expertise, and help shape the next phase of this journey!
 
 </div>
